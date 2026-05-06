@@ -9,8 +9,8 @@
   </a>
 </div>
 
-- 📚 Estudante de Analise e Desenvolvimento de Sistemas
-- 💻 Se aprimorando no back-end com foco em POO
+- 📚 Formado em Analise e Desenvolvimento de Sistemas
+- Dev do backend atuando com desenvolvimento Salesforce
 
 <div>
 <br>
